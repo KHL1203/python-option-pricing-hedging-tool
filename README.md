@@ -1,6 +1,6 @@
 ## Overview
 
-This project explores how European option pricing and delta hedging behave once you move past textbook assumptions into discrete rebalancing and trading frictions. It combines analytical Black-Scholes-Merton valuation with path-level hedging simulations so you can test parameter sensitivity, implied volatility inversion, and P&L spread across rebalancing frequencies.
+This project explores how option pricing and delta hedging behave once you move past textbook assumptions into discrete rebalancing and trading frictions. It combines analytical Black-Scholes-Merton valuation with path-level hedging simulations so you can test parameter sensitivity, implied volatility inversion, and P&L spread across rebalancing frequencies.
 
 ### What's Inside
 * **Pricing & Implied Volatility (`src/pricing/`):** European call/put pricing with dividend yield support, input validation, analytical Greeks (`delta`, `gamma`, `vega`, `theta`, `rho`), and implied volatility solving using Newton-Raphson with a bisection fallback.
