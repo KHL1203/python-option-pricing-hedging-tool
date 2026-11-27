@@ -1,6 +1,6 @@
 ## Overview
 
-This project looks at what happens to option pricing and delta hedging when you step out of idealized formulas and into real-world trading details like periodic rebalancing and transaction fees. It pairs analytical Black-Scholes-Merton pricing with simulated price paths so you can see how inputs affect value, back out implied volatility, and watch how hedging profit and loss tightens or spreads out as you trade more or less often.
+This project examines what happens to option pricing and delta hedging when you step out of idealized formulas and into real-world trading details like periodic rebalancing and transaction fees. It pairs analytical Black-Scholes-Merton pricing with simulated price paths so you can see how inputs affect value, back out implied volatility, and watch how hedging profit and loss tightens or spreads out as you trade more or less often.
 
 ### What's Inside
 * **Pricing & Implied Volatility (`src/pricing/`):** call/put pricing with dividend yield support, input validation, analytical Greeks (`delta`, `gamma`, `vega`, `theta`, `rho`), and implied volatility solving using Newton-Raphson with a bisection fallback.
